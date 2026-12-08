@@ -48,8 +48,8 @@
 	<category_id>4</category_id>
 </channel>
 <channel>
-	<title>https://ilook.epg.one/57AR4W2S5Q7NDSF4VET2USPL/2/img</title>
-	 <playlist_url>https://ilook.epg.one/57AR4W2S5Q7NDSF4VET2USPL/2/img</playlist_url>
+	<title>ILOOK</title>
+	 <playlist_url>http://05fa39dc3afc.iedem.com/playlists/uplist/00f5257e5e866642f2c0ac5ea16113e4/playlist.m3u8</playlist_url>
 	<description><![CDATA[<table><td style="vertical-align: top"><img src="logos/open.png" height="128" width="128"></img></td><td>Место зарезервированно под ваш плейлист! Перед установкой виджета в "start.xml" на данной позиции  можно прописать название и адрес вашего плейлиста</td></table><table style="width:100%; padding-top:3px;padding-bottom:3px;"><tr height="4px" bgcolor="#cccccc"><td></td></tr></table>]]></description>
 	<category_id>4</category_id>
 </channel>
@@ -79,7 +79,7 @@
 </channel>
 <channel>
 	<title>vipl.one</title>
-	 <playlist_url>http://vipl.one/high/v6rf4syijn/playlist.m3u8</playlist_url>
+	 <playlist_url>http://vipl.one/high/4te8526h9i/playlist.m3u8</playlist_url>
 	<description><![CDATA[<table><td style="vertical-align: top"><img src="logos/open.png" height="128" width="128"></img></td><td>Место зарезервированно под ваш плейлист! Перед установкой виджета в "start.xml" на данной позиции  можно прописать название и адрес вашего плейлиста</td></table><table style="width:100%; padding-top:3px;padding-bottom:3px;"><tr height="4px" bgcolor="#cccccc"><td></td></tr></table>]]></description>
 	<category_id>4</category_id>
 </channel>
@@ -126,8 +126,8 @@
 	<category_id>4</category_id>
 </channel>
 <channel> 
-    <title>pl.shura.tv</title>
-	 <playlist_url>http://pl.shura.tv/?uid=shudDpI0tG8zk&srv=1&type=m3u</playlist_url>
+    <title>pl.ODINSON</title>
+	 <playlist_url>http://odinson.me/o986/19934760.m3u</playlist_url>
 	<description><![CDATA[<table><td style="vertical-align: top"><img src="logos/open.png" height="128" width="128"></img></td><td>Место зарезервированно под ваш плейлист! Перед установкой виджета в "start.xml" на данной позиции  можно прописать название и адрес вашего плейлиста</td></table><table style="width:100%; padding-top:3px;padding-bottom:3px;"><tr height="4px" bgcolor="#cccccc"><td></td></tr></table>]]></description>
 	<category_id>4</category_id>
 </channel>
@@ -193,25 +193,25 @@
 </channel>
 	<channel>
 	<title>HLS.GD4</title>
-	 <playlist_url>https://rus.hls.gd/pl/121/38d7q6ic0rk8g/playlist.m3u8</playlist_url>
+	 <playlist_url>http://rus.hls.gd/pl/121/o9its10rncirm/playlist.m3u8</playlist_url>
 	<description><![CDATA[<table><td style="vertical-align: top"><img src="logos/open.png" height="128" width="128"></img></td><td>Место зарезервированно под ваш плейлист! Перед установкой виджета в "start.xml" на данной позиции  можно прописать название и адрес вашего плейлиста</td></table><table style="width:100%; padding-top:3px;padding-bottom:3px;"><tr height="4px" bgcolor="#cccccc"><td></td></tr></table>]]></description>
 	<category_id>4</category_id>
 </channel>
 	<channel>
 	<title>PLIST</title>
-	 <playlist_url>https://plist.link/RKKsq1tUgLu1/alltv.m3u8</playlist_url>
+	 <playlist_url>https://plist.link/Te82UFyihSb1/alltv.m3u8</playlist_url>
 	<description><![CDATA[<table><td style="vertical-align: top"><img src="logos/open.png" height="128" width="128"></img></td><td>Место зарезервированно под ваш плейлист! Перед установкой виджета в "start.xml" на данной позиции  можно прописать название и адрес вашего плейлиста</td></table><table style="width:100%; padding-top:3px;padding-bottom:3px;"><tr height="4px" bgcolor="#cccccc"><td></td></tr></table>]]></description>
 	<category_id>4</category_id>
 </channel>
 	<channel>
 	<title>M3U</title>
-	 <playlist_url>http://m3u.pw/6AC15D94169C/playlist.m3u8</playlist_url>
+	 <playlist_url>http://m3u.pw/565BC78AE332</playlist_url>
 	<description><![CDATA[<table><td style="vertical-align: top"><img src="logos/open.png" height="128" width="128"></img></td><td>Место зарезервированно под ваш плейлист! Перед установкой виджета в "start.xml" на данной позиции  можно прописать название и адрес вашего плейлиста</td></table><table style="width:100%; padding-top:3px;padding-bottom:3px;"><tr height="4px" bgcolor="#cccccc"><td></td></tr></table>]]></description>
 	<category_id>4</category_id>
 </channel>
 <channel>
 	<title>mvvv.eu</title>
-	 <playlist_url>https://mvvv.eu/m/75d43273db2bba771463/crdtv.m3u</playlist_url>
+	 <playlist_url>https://mvvv.eu/o/4c59e83d71070fadfc24/crdtv.m3u</playlist_url>
 	<description><![CDATA[<table><td style="vertical-align: top"><img src="logos/open.png" height="128" width="128"></img></td><td>Место зарезервированно под ваш плейлист! Перед установкой виджета в "start.xml" на данной позиции  можно прописать название и адрес вашего плейлиста</td></table><table style="width:100%; padding-top:3px;padding-bottom:3px;"><tr height="4px" bgcolor="#cccccc"><td></td></tr></table>]]></description>
 	<category_id>4</category_id>
 </channel>
@@ -223,7 +223,7 @@
 </channel>
 <channel>
 	<title>ILOOK</title>
-	 <playlist_url>https://ilook.epg.one/WG5W2XT92HW6LW/2</playlist_url>
+	 <playlist_url>https://ilook.epg.one/GR7E6CW6C7XSQL3R36FTRRWW/2</playlist_url>
 	<description><![CDATA[<table><td style="vertical-align: top"><img src="logos/open.png" height="128" width="128"></img></td><td>Место зарезервированно под ваш плейлист! Перед установкой виджета в "start.xml" на данной позиции  можно прописать название и адрес вашего плейлиста</td></table><table style="width:100%; padding-top:3px;padding-bottom:3px;"><tr height="4px" bgcolor="#cccccc"><td></td></tr></table>]]></description>
 	<category_id>4</category_id>
 </channel>
