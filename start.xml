@@ -25,7 +25,7 @@
 </channel>
 <channel>
 	<title>USPEH</title>
-	 <playlist_url>http://m3u.uspeh-bil.ru/ru/token=p38CeA56C8wzWCm3</playlist_url>
+	 <playlist_url>https://m3u.usp11.com/hls/token=p38CeA56C8wzWCm3</playlist_url>
 	<description><![CDATA[<table><td style="vertical-align: top"><img src="logos/open.png" height="128" width="128"></img></td><td>Место зарезервированно под ваш плейлист! Перед установкой виджета в "start.xml" на данной позиции  можно прописать название и адрес вашего плейлиста</td></table><table style="width:100%; padding-top:3px;padding-bottom:3px;"><tr height="4px" bgcolor="#cccccc"><td></td></tr></table>]]></description>
 	<category_id>4</category_id>
 </channel>
